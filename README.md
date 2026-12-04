@@ -1,8 +1,16 @@
 # Adam Pollack
 
-I build software for music libraries, data workflows, and automation.
+I’m a software and systems engineer. I build tools to answer questions about my music library, keep track of what changed, and make bulk edits easier to review.
+
 [Portfolio](https://adampollack.net)
 
-- [Personal Music Library](https://github.com/mrdc1790/personal-music-library) — Capture Spotify playlist history in a local catalog, find every playlist a track appears in, and compare snapshots. Start with the offline demo.
-- [Spotify Shadow Release Migrator](https://github.com/mrdc1790/spotify-shadow-release-migrator) — Review planned track or album replacements before applying them across editable playlists.
-- [SoundCloud Likes Downloader](https://github.com/mrdc1790/Soundcloud-Likes-Downloader) — Back up your SoundCloud likes with Python.
+## Start here
+
+**Personal Music Library** turns Spotify playlist history into a local SQLite catalog. It can resume an interrupted capture and compare snapshots down to individual track placements, including duplicates.
+
+[See the offline demo output](https://github.com/mrdc1790/personal-music-library#offline-demo-output) · [Read the technical case study](https://github.com/mrdc1790/personal-music-library/blob/main/docs/PROJECT_OVERVIEW.md)
+
+## More projects
+
+- **Spotify Shadow Release Migrator** shows which playlists would be affected by a track or album replacement so you can review the plan before applying it. [View the project](https://github.com/mrdc1790/spotify-shadow-release-migrator)
+- **SoundCloud Likes Downloader** is a Python tool for downloading and backing up your SoundCloud likes. [View the project](https://github.com/mrdc1790/Soundcloud-Likes-Downloader)
