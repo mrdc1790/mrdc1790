@@ -6,9 +6,9 @@ I’m a software and systems engineer. I build tools to answer questions about m
 
 ## Start here
 
-**Personal Music Library** explores music collections in a local SQLite catalog, including duplicate track placements and snapshot comparisons. The offline demo uses fictional data. Spotify API capture and historical retention are paused for policy review.
+**Personal Music Library** explores music collections in a local SQLite catalog, including duplicate track placements and snapshot comparisons. The repository is private, and the portfolio example uses fictional data. Spotify API capture and historical retention are paused for policy review.
 
-[See the offline demo output](https://github.com/mrdc1790/personal-music-library#offline-demo-output) · [Read the technical case study](https://github.com/mrdc1790/personal-music-library/blob/main/docs/PROJECT_OVERVIEW.md)
+[Read the case study and try the browser example](https://adampollack.net/personal-music-library.html)
 
 ## More projects
 
