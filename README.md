@@ -1,5 +1,7 @@
 # Adam Pollack
 
+<img src="profile.jpg" alt="Adam Pollack" width="180" align="right">
+
 I’m a software and systems engineer. I build tools to answer questions about my music library, keep track of what changed, and make bulk edits easier to review.
 
 [Portfolio](https://adampollack.net)
