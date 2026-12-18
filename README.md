@@ -1,17 +1,24 @@
 # Adam Pollack
 
-I’m a software and systems engineer. I build tools to answer questions about my music library, keep track of what changed, and make bulk edits easier to review.
+I’m a software and systems engineer. I build tools for organizing collections, reviewing data changes, and keeping personal archives portable.
 
-[Portfolio](https://adampollack.net)
+[Portfolio](https://adampollack.net) · [Projects and demos](https://adampollack.net/projects.html)
 
-## Start here
+## Featured project
 
-**Personal Music Library** explores music collections in a local SQLite catalog, including duplicate track placements and snapshot comparisons. The repository is private, and the portfolio example uses fictional data. Spotify API capture and historical retention are paused for policy review.
+### Yearly Favorites
 
-[Read the case study and try the browser example](https://adampollack.net/personal-music-library.html)
+An offline-first app for ranking films, music, shows, books, games, and live events. Keep separate rankings for what came out this year and what you discovered this year, even when the same title belongs on both lists. Review spreadsheet imports before adding them to your archive, and share a ballot with friends.
 
-## More projects
+[View the source and sample screenshots](https://github.com/mrdc1790/yearly-favorites) · [Download the offline app](https://github.com/mrdc1790/yearly-favorites/releases/latest/download/yearly-favorites.html)
 
-- **Yearly Favorites** is an offline-first media curation tool. Build annual and all-time collections, review imports, and compare ballots with friends. [View the project](https://github.com/mrdc1790/yearly-favorites)
-- **Spotify Shadow Release Migrator** previews track or album replacements across playlists. Live Spotify use and recovery-state requirements are under policy review. [View the project](https://github.com/mrdc1790/spotify-shadow-release-migrator)
-- **SoundCloud Likes Downloader** is a Python tool for downloading and backing up your SoundCloud likes. [View the project](https://github.com/mrdc1790/Soundcloud-Likes-Downloader)
+## Music and data tools
+
+- [Spotify Followed Artists](https://github.com/mrdc1790/spotify-followed-artists) — Export followed-artist lists, compare saved snapshots offline, and preview artist and live-set updates for a rankings workbook.
+- [Artist and Set Explorer](https://adampollack.net/artist-set-explorer.html) — Explore how artist rankings and concert history fit together in a browser demo with fictional data.
+
+## Earlier work
+
+- [Personal Music Library case study](https://adampollack.net/personal-music-library.html) — A local SQLite catalog with a sample playlist comparison.
+- [Spotify Shadow Release Migrator](https://github.com/mrdc1790/spotify-shadow-release-migrator) — Preview where tracks appear and review replacement plans across playlists. Live Spotify use is under policy review.
+- [SoundCloud Likes Downloader](https://github.com/mrdc1790/Soundcloud-Likes-Downloader) — A Python tool for downloading and backing up SoundCloud likes.
