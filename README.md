@@ -12,6 +12,10 @@ An offline-first app for ranking films, music, shows, books, games, and live eve
 
 [View the source and sample screenshots](https://github.com/mrdc1790/yearly-favorites) · [Download the offline app](https://github.com/mrdc1790/yearly-favorites/releases/latest/download/yearly-favorites.html)
 
+## Systems and reliability
+
+- [Actual Budget Toolkit](https://github.com/mrdc1790/actual-budget-toolkit) — Review portable Actual Budget exports offline and create encrypted, checksummed recovery points. I used the toolkit to rehearse restoring a self-hosted budget and verify recovery from a fresh client.
+
 ## Music and data tools
 
 - [Spotify Followed Artists](https://github.com/mrdc1790/spotify-followed-artists) — Export followed-artist lists, compare saved snapshots offline, and preview artist and live-set updates for a rankings workbook.
