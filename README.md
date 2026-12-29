@@ -10,9 +10,9 @@ I’m a software and systems engineer. I build tools for organizing collections,
 
 I built an offline media yearbook where one film can rank differently on your discovery and release lists. Review spreadsheet matches before importing and reopen a saved backup in another browser.
 
-[v1.0.0](https://github.com/mrdc1790/yearly-favorites-studio/releases/tag/v1.0.0) reads backups through schema 6. The schema 7 build on `main` lets you compare years, keep unranked history and download only the lists you choose for a ballot.
+[v1.1.0](https://github.com/mrdc1790/yearly-favorites-studio/releases/tag/v1.1.0) lets you rank several titles at once, keep discoveries unranked until you’re ready, compare years and choose which lists to share on a ballot.
 
-[View source and screenshots](https://github.com/mrdc1790/yearly-favorites-studio) · [Download v1.0.0](https://github.com/mrdc1790/yearly-favorites-studio/releases/download/v1.0.0/yearly-favorites.html)
+[View source and screenshots](https://github.com/mrdc1790/yearly-favorites-studio) · [Download v1.1.0](https://github.com/mrdc1790/yearly-favorites-studio/releases/download/v1.1.0/yearly-favorites.html)
 
 ## Systems and reliability
 
