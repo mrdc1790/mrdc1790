@@ -6,11 +6,13 @@ I’m a software and systems engineer. I build tools for organizing collections,
 
 ## Featured project
 
-### Yearly Favorites
+### Yearly Favorites Studio
 
-An offline-first app for ranking films, music, shows, books, games, and live events. Keep separate rankings for what came out this year and what you discovered this year, even when the same title belongs on both lists. Review spreadsheet imports before adding them to your archive, and share a ballot with friends.
+I built an offline media yearbook where one film can rank differently on your discovery and release lists. Review spreadsheet matches before importing and reopen a saved backup in another browser.
 
-[View the source and sample screenshots](https://github.com/mrdc1790/yearly-favorites) · [Download the offline app](https://github.com/mrdc1790/yearly-favorites/releases/latest/download/yearly-favorites.html)
+[v1.0.0](https://github.com/mrdc1790/yearly-favorites-studio/releases/tag/v1.0.0) reads backups through schema 6. The schema 7 build on `main` lets you compare years, keep unranked history and download only the lists you choose for a ballot.
+
+[View source and screenshots](https://github.com/mrdc1790/yearly-favorites-studio) · [Download v1.0.0](https://github.com/mrdc1790/yearly-favorites-studio/releases/download/v1.0.0/yearly-favorites.html)
 
 ## Systems and reliability
 
