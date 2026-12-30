@@ -4,27 +4,29 @@ I’m a software and systems engineer. I build tools for organizing collections,
 
 [Portfolio](https://adampollack.net) · [Projects and demos](https://adampollack.net/projects.html)
 
-## Featured project
+## Featured projects
 
-### Yearly Favorites Studio
+### [Yearly Favorites Studio](https://github.com/mrdc1790/yearly-favorites-studio)
 
-I built an offline media yearbook where one film can rank differently on your discovery and release lists. Review spreadsheet matches before importing and reopen a saved backup in another browser.
+I built an offline yearbook that lets one film hold independent positions on two lists. You can review spreadsheet matches before importing, compare rankings across years and reopen older archives in a newer release.
 
-[v1.1.0](https://github.com/mrdc1790/yearly-favorites-studio/releases/tag/v1.1.0) lets you rank several titles at once, keep discoveries unranked until you’re ready, compare years and choose which lists to share on a ballot.
+[Download v1.1.0](https://github.com/mrdc1790/yearly-favorites-studio/releases/download/v1.1.0/yearly-favorites.html) · [Read the case study](https://adampollack.net/yearly-favorites.html)
 
-[View source and screenshots](https://github.com/mrdc1790/yearly-favorites-studio) · [Download v1.1.0](https://github.com/mrdc1790/yearly-favorites-studio/releases/download/v1.1.0/yearly-favorites.html)
+### [Actual Budget Toolkit](https://github.com/mrdc1790/actual-budget-toolkit)
 
-## Systems and reliability
+I built an offline export reviewer and an encrypted backup tool for Actual Budget. I restored two backups on isolated servers, connected fresh clients and checked transactions, balances and funding rules against each snapshot.
 
-- [Actual Budget Toolkit](https://github.com/mrdc1790/actual-budget-toolkit) — Review portable Actual Budget exports offline and create encrypted, checksummed recovery points. I used the toolkit to rehearse restoring a self-hosted budget and verify recovery from a fresh client.
+[See the recovery tests](https://adampollack.net/actual-budget.html)
 
-## Music and data tools
+### [Artist and Set Explorer](https://adampollack.net/artist-set-explorer.html)
 
-- [Spotify Followed Artists](https://github.com/mrdc1790/spotify-followed-artists) — Export followed-artist lists, compare saved snapshots offline, and preview artist and live-set updates for a rankings workbook.
-- [Artist and Set Explorer](https://adampollack.net/artist-set-explorer.html) — Explore how artist rankings and concert history fit together in a browser demo with fictional data.
+I joined artist rankings to concert logs in the browser. The demo uses fictional data to show how aliases and shared sets affect attendance totals. Select an artist to inspect every set behind the count.
+
+[View the portfolio source](https://github.com/mrdc1790/mrdc1790.github.io)
 
 ## Earlier work
 
+- [Spotify Followed Artists](https://github.com/mrdc1790/spotify-followed-artists) — Export followed-artist lists, compare saved snapshots offline, and preview artist and live-set updates for a rankings workbook.
 - [Personal Music Library case study](https://adampollack.net/personal-music-library.html) — A local SQLite catalog with a sample playlist comparison.
 - [Spotify Shadow Release Migrator](https://github.com/mrdc1790/spotify-shadow-release-migrator) — Preview where tracks appear and review replacement plans across playlists. Live Spotify use is under policy review.
 - [SoundCloud Likes Downloader](https://github.com/mrdc1790/Soundcloud-Likes-Downloader) — A Python tool for downloading and backing up SoundCloud likes.
